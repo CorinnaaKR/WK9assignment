@@ -1,3 +1,5 @@
+//TODO: RENDER A FORM FOR THE USER TO CREATE NEW POSTS
+
 import { db } from "@utils/dbConnection";
 import Link from "next/link";
 import { revalidatePath } from "next/cache";
