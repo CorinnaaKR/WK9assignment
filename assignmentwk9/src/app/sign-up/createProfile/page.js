@@ -19,9 +19,9 @@ export default function createProfilePage() {
     console.log(formData);
 
     const formValues = {
-      title: formData.get("username"),
-      author: formData.get("about"),
-      blurb: formData.get("blurb"),
+      username: formData.get("username"),
+      about: formData.get("about"),
+      interests: formData.get("interests"),
     };
 
     console.log(formValues);
